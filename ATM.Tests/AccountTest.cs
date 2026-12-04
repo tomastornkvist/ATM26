@@ -1,12 +1,13 @@
-﻿namespace ATM.ATM.Tests;
-
 using Xunit;
 
-public class AccountTest
+namespace ATM.Tests
 {
-    [Fact]
-    public void Test1()
+    public class AccountTest
     {
-
+        [Fact]
+        public void AccountTest1()
+        {
+            Assert.True(true);
+        }
     }
 }
